@@ -1,0 +1,11 @@
+{
+  "title": "toko game online",
+  "description": "Explore and purchase online games through a streamlined storefront designed to help gamers find titles and complete orders with ease.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
