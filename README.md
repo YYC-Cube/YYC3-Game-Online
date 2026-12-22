@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-80%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 印尼语游戏充值商店（Top-up Store）高保真原型：首页、游戏目录、游戏详情与结账四页流程，内置 Mobile Legends / Free Fire / PUBG Mobile / Valorant / Genshin Impact / Roblox 六款游戏的钻石/UC/VP 等充值套餐模拟下单。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
