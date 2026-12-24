@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-game-online", "ai-family", "coverage-gated", "game", "multiplayer", "online", "typescript", "web-game", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
