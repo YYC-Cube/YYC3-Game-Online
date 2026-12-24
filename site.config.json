@@ -1,11 +1,15 @@
 {
-  "title": "toko game online",
-  "description": "Explore and purchase online games through a streamlined storefront designed to help gamers find titles and complete orders with ease.",
+  "title": "YYC³ 在线游戏商城",
+  "description": "简洁的在线游戏商店，帮助玩家浏览、查找并购买游戏。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
